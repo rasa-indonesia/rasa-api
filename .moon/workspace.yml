@@ -1,0 +1,5 @@
+projects:
+  rasa-api: '.'
+
+vcs:
+  defaultBranch: main

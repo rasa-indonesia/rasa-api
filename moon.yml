@@ -1,0 +1,11 @@
+language: rust
+
+tasks:
+  build:
+    command: 'cargo build --locked'
+    options:
+      cache: false
+  test:
+    command: 'cargo test --locked'
+    options:
+      cache: false
